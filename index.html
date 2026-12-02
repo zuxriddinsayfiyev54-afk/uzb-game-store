@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UZB GAME STORE</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090909;color:white;
+ font-family:Arial,sans-serif;padding:20px;
+}
+header{text-align:center;padding:25px 0}
+.logo{color:#f5c542;font-size:30px;font-weight:bold}
+.sub{color:#aaa;font-size:13px}
+h2{color:#f5c542}
+.card{
+ background:#171717;border:1px solid #80651c;
+ border-radius:16px;padding:18px;margin:15px 0;
+}
+.card h3{margin-top:0}
+button{
+ background:linear-gradient(90deg,#bd8b16,#f5d36b);
+ color:#111;border:0;padding:13px 20px;
+ border-radius:10px;font-weight:bold;width:100%;
+ font-size:15px;
+}
+.price{color:#f5c542;font-size:20px;font-weight:bold}
+footer{text-align:center;color:#888;margin-top:35px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">👑 UZB GAME STORE</div>
+ <p class="sub">GAMING MARKET • PREMIUM SHOP</p>
+</header>
+
+<h2>🔥 Bosh sahifa</h2>
+<p>O‘yin mahsulotlarini tanlang!</p>
+
+<div class="card">
+ <h3>🎮 PUBG MOBILE</h3>
+ <p>UC paketlari</p>
+ <div class="price">UC SHOP</div>
+ <button onclick="order('PUBG MOBILE UC')">
+ Buyurtma berish
+ </button>
+</div>
+
+<div class="card">
+ <h3>💎 FREE FIRE</h3>
+ <p>Diamond paketlari</p>
+ <div class="price">DIAMOND SHOP</div>
+ <button onclick="order('FREE FIRE DIAMOND')">
+ Buyurtma berish
+ </button>
+</div>
+
+<div class="card">
+ <h3>📦 Buyurtmalar</h3>
+ <p>Buyurtma berish uchun mahsulotni tanlang.</p>
+</div>
+
+<footer>
+ © 2026 UZB GAME STORE<br>
+ Barcha huquqlar himoyalangan
+</footer>
+
+<script>
+function order(product){
+ alert(product + " tanlandi! Buyurtma tizimi tez orada ulanadi.");
+}
+</script>
+</body>
+</html>
